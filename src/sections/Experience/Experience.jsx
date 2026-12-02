@@ -9,9 +9,9 @@ import {
   FaCode,
   FaLaptopCode
 } from 'react-icons/fa'
-import './PortfolioExperience.css'
+import './Experience.css'
 
-const PortfolioExperience = () => {
+function Experience() {
   const [filter, setFilter] = useState('all')
 
   const experiences = [
@@ -289,4 +289,4 @@ const PortfolioExperience = () => {
   )
 }
 
-export default PortfolioExperience
+export default Experience

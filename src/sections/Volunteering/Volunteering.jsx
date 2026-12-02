@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { FaHeart, FaCamera, FaTshirt, FaHandsHelping, FaTimes } from 'react-icons/fa'
-import './PortfolioVolunteering.css'
+import './Volunteering.css'
 
 const volunteeringImages = [
   '/sulam1.jpeg',
@@ -15,7 +15,7 @@ const volunteeringImages = [
   '/sulam10.jpeg',
 ]
 
-const PortfolioVolunteering = () => {
+function Volunteering() {
   const [activePhoto, setActivePhoto] = useState(null)
 
   return (
@@ -106,4 +106,4 @@ const PortfolioVolunteering = () => {
   )
 }
 
-export default PortfolioVolunteering
+export default Volunteering

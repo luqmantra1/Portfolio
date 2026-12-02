@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { FaExternalLinkAlt, FaGithub, FaLaptopCode, FaCheckCircle, FaStar } from 'react-icons/fa'
-import './PortfolioProjects.css'
+import './Projects.css'
 
-const PortfolioProjects = () => {
+function Projects() {
   const [activeCategory, setActiveCategory] = useState('all')
 
   const projects = [
@@ -298,4 +298,4 @@ const PortfolioProjects = () => {
   )
 }
 
-export default PortfolioProjects
+export default Projects

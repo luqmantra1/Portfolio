@@ -13,9 +13,9 @@ import {
 } from 'react-icons/fa'
 import { SiDocker, SiLinux, SiReact, SiLaravel } from 'react-icons/si'
 import avatarImg from '../../assets/images/avatar.jpg'
-import './PortfolioHero.css'
+import './Hero.css'
 
-const PortfolioHero = () => {
+function Hero() {
   const roles = [
     'Data Engineer at PETRONAS',
     'Full-Stack Developer (Next.js, Laravel, React)',
@@ -312,4 +312,4 @@ const PortfolioHero = () => {
   )
 }
 
-export default PortfolioHero
+export default Hero

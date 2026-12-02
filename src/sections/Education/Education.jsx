@@ -1,7 +1,7 @@
 import { FaGraduationCap, FaAward, FaExternalLinkAlt, FaCheckCircle, FaShieldAlt } from 'react-icons/fa'
-import './PortfolioEducation.css'
+import './Education.css'
 
-const PortfolioEducation = () => {
+function Education() {
   const educationList = [
     {
       degree: 'Bachelor of IT (Honours) in Cyber Security',
@@ -291,4 +291,4 @@ const PortfolioEducation = () => {
   )
 }
 
-export default PortfolioEducation
+export default Education

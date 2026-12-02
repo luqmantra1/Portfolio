@@ -8,9 +8,9 @@ import {
   FaCheckCircle,
   FaTerminal
 } from 'react-icons/fa'
-import './PortfolioAbout.css'
+import './About.css'
 
-const PortfolioAbout = () => {
+function About() {
   const pillars = [
     {
       icon: <FaServer className="pillar-icon" />,
@@ -154,4 +154,4 @@ const PortfolioAbout = () => {
   )
 }
 
-export default PortfolioAbout
+export default About

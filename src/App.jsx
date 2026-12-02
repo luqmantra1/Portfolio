@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
-import LoadingScreen from './components/LoadingScreen'
-import Portfolio from './components/Portfolio'
+import LoadingScreen from './components/ui/LoadingScreen'
+import Portfolio from './components/layout/Portfolio'
 import ResumeApp from './resume/App'
 
 function App() {

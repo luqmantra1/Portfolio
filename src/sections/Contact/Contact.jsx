@@ -10,9 +10,9 @@ import {
   FaCheckCircle,
   FaShieldAlt
 } from 'react-icons/fa'
-import './PortfolioContact.css'
+import './Contact.css'
 
-const PortfolioContact = () => {
+function Contact() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -216,4 +216,4 @@ const PortfolioContact = () => {
   )
 }
 
-export default PortfolioContact
+export default Contact

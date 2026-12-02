@@ -21,9 +21,9 @@ import {
   SiMysql, 
   SiWordpress 
 } from 'react-icons/si'
-import './PortfolioSkills.css'
+import './Skills.css'
 
-const PortfolioSkills = () => {
+function Skills() {
   const skillCategories = [
     {
       id: 'linux-infra',
@@ -162,4 +162,4 @@ const PortfolioSkills = () => {
   )
 }
 
-export default PortfolioSkills
+export default Skills

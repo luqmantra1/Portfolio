@@ -1,15 +1,15 @@
 import { useState, useEffect } from 'react'
-import PortfolioNav from './portfolio/PortfolioNav'
-import PortfolioHero from './portfolio/PortfolioHero'
-import PortfolioAbout from './portfolio/PortfolioAbout'
-import PortfolioExperience from './portfolio/PortfolioExperience'
-import PortfolioEducation from './portfolio/PortfolioEducation'
-import PortfolioProjects from './portfolio/PortfolioProjects'
-import PortfolioSkills from './portfolio/PortfolioSkills'
-import PortfolioServicesPricing from './portfolio/PortfolioServicesPricing'
-import PortfolioVolunteering from './portfolio/PortfolioVolunteering'
-import PortfolioContact from './portfolio/PortfolioContact'
-import PortfolioFooter from './portfolio/PortfolioFooter'
+import Nav from '../Nav'
+import Hero from '../../../sections/Hero'
+import About from '../../../sections/About'
+import Experience from '../../../sections/Experience'
+import Education from '../../../sections/Education'
+import Projects from '../../../sections/Projects'
+import Skills from '../../../sections/Skills'
+import ServicesPricing from '../../../sections/ServicesPricing'
+import Volunteering from '../../../sections/Volunteering'
+import Contact from '../../../sections/Contact'
+import Footer from '../Footer'
 import './Portfolio.css'
 
 const Portfolio = ({ onNavigateToResume }) => {
@@ -68,26 +68,26 @@ const Portfolio = ({ onNavigateToResume }) => {
       />
 
       {/* Navigation Bar */}
-      <PortfolioNav 
+      <Nav 
         activeSection={activeSection} 
         onNavigateToResume={onNavigateToResume} 
       />
 
       {/* Page Sections */}
       <main className="portfolio-main-content">
-        <PortfolioHero />
-        <PortfolioAbout />
-        <PortfolioExperience />
-        <PortfolioEducation />
-        <PortfolioProjects />
-        <PortfolioSkills />
-        <PortfolioServicesPricing />
-        <PortfolioVolunteering />
-        <PortfolioContact />
+        <Hero />
+        <About />
+        <Experience />
+        <Education />
+        <Projects />
+        <Skills />
+        <ServicesPricing />
+        <Volunteering />
+        <Contact />
       </main>
 
       {/* Footer */}
-      <PortfolioFooter />
+      <Footer />
     </div>
   )
 }

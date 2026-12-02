@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useMemo } from 'react'
 import { FaChevronDown, FaSearch, FaTimes, FaCheck } from 'react-icons/fa'
-import { countryCodes, defaultCountry } from '../../data/countryCodes'
+import { countryCodes, defaultCountry } from './countryCodes.data'
 import './CountryCodeSelect.css'
 
 const CountryCodeSelect = ({

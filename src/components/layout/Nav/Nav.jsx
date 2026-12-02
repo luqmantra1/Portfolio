@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react'
 import { FaBars, FaTimes, FaFileAlt, FaShieldAlt, FaRocket, FaEnvelope } from 'react-icons/fa'
-import avatarImg from '../../assets/images/avatar.jpg'
-import './PortfolioNav.css'
+import avatarImg from '../../../assets/images/avatar.jpg'
+import './Nav.css'
 
-const PortfolioNav = ({ activeSection, onNavigateToResume }) => {
+function Nav({ activeSection, onNavigateToResume }) {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -187,4 +187,4 @@ const PortfolioNav = ({ activeSection, onNavigateToResume }) => {
   )
 }
 
-export default PortfolioNav
+export default Nav

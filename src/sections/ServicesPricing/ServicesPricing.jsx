@@ -14,10 +14,10 @@ import {
   FaTimes,
   FaTag
 } from 'react-icons/fa'
-import './PortfolioServicesPricing.css'
-import CountryCodeSelect from './CountryCodeSelect'
+import './ServicesPricing.css'
+import CountryCodeSelect from '../../components/ui/CountryCodeSelect'
 
-const PortfolioServicesPricing = () => {
+function ServicesPricing() {
   const [selectedPlan, setSelectedPlan] = useState(null)
   const [inquirySent, setInquirySent] = useState(false)
   const [copied, setCopied] = useState(false)
@@ -407,4 +407,4 @@ ${formData.name || 'Prospective Client'}`
   )
 }
 
-export default PortfolioServicesPricing
+export default ServicesPricing

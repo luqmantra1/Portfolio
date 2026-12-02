@@ -1,7 +1,7 @@
 import { FaHeart, FaGithub, FaLinkedin, FaAward, FaEnvelope, FaArrowUp, FaShieldAlt } from 'react-icons/fa'
-import './PortfolioFooter.css'
+import './Footer.css'
 
-const PortfolioFooter = () => {
+function Footer() {
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -113,4 +113,4 @@ const PortfolioFooter = () => {
   )
 }
 
-export default PortfolioFooter
+export default Footer
