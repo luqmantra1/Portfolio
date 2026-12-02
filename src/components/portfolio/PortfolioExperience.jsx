@@ -19,17 +19,22 @@ const PortfolioExperience = () => {
       id: 'petronas',
       title: 'Data Engineer',
       company: 'PETRONAS',
-      location: '[CONFIRM]',
+      location: 'Malaysia',
       period: 'November 2026 - Present',
-      type: '[CONFIRM]',
+      type: '',
       category: 'enterprise',
       isCurrent: true,
       icon: <FaBriefcase />,
-      summary: '[CONFIRM: Short summary of your Data Engineer role at PETRONAS]',
+      summary: 'I work on data pipelines and reporting, and I am introducing gamification as a new way to raise data-ethics awareness inside the company.',
       achievements: [
-        '[CONFIRM: 2 or 3 short bullets about my day-to-day data engineering work]'
+        'Support the development, testing and validation of data pipelines, working under senior engineer guidance.',
+        'Write SQL queries to check, reconcile and verify data, and help troubleshoot pipeline and data issues.',
+        'Introduced gamification as a new approach to data-ethics awareness: built a web app with short games and a leaderboard using Next.js and Supabase.',
+        'Created a graphic animation series of three episodes to support the data-ethics campaign.',
+        'Working on Power BI dashboards to report statistics from the app.',
+        'Explored Microsoft Entra ID for staff sign-in; this was not taken forward.'
       ],
-      skills: ['[CONFIRM: Tools & technologies]']
+      skills: ['SQL', 'ETL', 'Data Pipelines', 'Power BI', 'Next.js', 'Supabase', 'PostgreSQL']
     },
     {
       id: 'fronix',
@@ -235,7 +240,9 @@ const PortfolioExperience = () => {
                           <span className="status-dot"></span> Current Role
                         </span>
                       )}
-                      <span className="badge badge-indigo">{exp.type}</span>
+                      {exp.type && (
+                        <span className="badge badge-indigo">{exp.type}</span>
+                      )}
                     </div>
                   </div>
                   <div className="exp-company-row">
