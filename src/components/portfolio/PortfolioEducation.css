@@ -327,10 +327,12 @@
   .certs-grid {
     grid-template-columns: 1fr;
   }
+
   .certs-section-heading {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .view-all-credly-btn {
     width: 100%;
     justify-content: center;
@@ -342,12 +344,15 @@
     padding: 1.3rem 1rem;
     gap: 1rem;
   }
+
   .edu-degree-title {
     font-size: 1.15rem;
   }
+
   .cert-card {
     padding: 1.25rem 1rem;
   }
+
   .edu-highlights-box {
     padding: 1rem 0.85rem;
   }

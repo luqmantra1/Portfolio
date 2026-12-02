@@ -134,7 +134,8 @@
   border: 1px solid rgba(56, 189, 248, 0.25);
 }
 
-.level-enterprise, .level-certified {
+.level-enterprise,
+.level-certified {
   background: rgba(16, 185, 129, 0.12);
   color: #34d399;
   border: 1px solid rgba(16, 185, 129, 0.25);
@@ -176,12 +177,15 @@
     padding: 1.3rem 1rem;
     gap: 1.1rem;
   }
+
   .skills-items-list {
     padding: 0.9rem;
   }
+
   .skill-item-name {
     font-size: 0.82rem;
   }
+
   .skill-level-badge {
     font-size: 0.68rem;
     padding: 0.15rem 0.45rem;

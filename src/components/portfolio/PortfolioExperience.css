@@ -206,12 +206,15 @@
   .experience-card {
     padding: 1.5rem;
   }
+
   .exp-card-header {
     flex-direction: column;
   }
+
   .exp-icon-box {
     margin-top: 0;
   }
+
   .exp-company-row {
     flex-direction: column;
     align-items: flex-start;
@@ -224,15 +227,19 @@
     padding: 1.25rem 1rem;
     gap: 1.1rem;
   }
+
   .exp-role-title {
     font-size: 1.15rem;
   }
+
   .exp-achievements-box {
     padding: 1rem 0.85rem;
   }
+
   .achievement-item {
     font-size: 0.85rem;
   }
+
   .filter-btn {
     padding: 0.45rem 0.9rem;
     font-size: 0.82rem;
