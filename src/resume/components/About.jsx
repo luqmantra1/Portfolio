@@ -7,8 +7,8 @@ const About = () => {
       <div className="about-content">
         <div className="about-text">
           <p className="about-intro">
-            IT professional with hands-on experience bridging software development and server infrastructure.
-            Skilled in building and supporting data-driven applications using Python and PHP (Laravel), including
+            Data Engineer at PETRONAS with earlier experience in technical support and full-stack software engineering,
+            and a continued focus on DevOps. Skilled in building and supporting data-driven applications using Python and PHP (Laravel), including
             RESTful API integration, with practical experience integrating frontend interfaces with backend logic.
           </p>
           <p>

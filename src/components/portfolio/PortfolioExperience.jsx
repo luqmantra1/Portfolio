@@ -16,6 +16,22 @@ const PortfolioExperience = () => {
 
   const experiences = [
     {
+      id: 'petronas',
+      title: 'Data Engineer',
+      company: 'PETRONAS',
+      location: '[CONFIRM]',
+      period: 'November 2026 - Present',
+      type: '[CONFIRM]',
+      category: 'enterprise',
+      isCurrent: true,
+      icon: <FaBriefcase />,
+      summary: '[CONFIRM: Short summary of your Data Engineer role at PETRONAS]',
+      achievements: [
+        '[CONFIRM: 2 or 3 short bullets about my day-to-day data engineering work]'
+      ],
+      skills: ['[CONFIRM: Tools & technologies]']
+    },
+    {
       id: 'fronix',
       title: 'Technical Support Engineer',
       company: 'Fronix Sdn Bhd',
@@ -23,7 +39,7 @@ const PortfolioExperience = () => {
       period: 'April 2026 - Present',
       type: 'Full-time',
       category: 'enterprise',
-      isCurrent: true,
+      isCurrent: false,
       icon: <FaServer />,
       summary: 'Administering enterprise Linux infrastructure and endpoint threat protection for nationwide national healthcare and public broadcasting institutions.',
       achievements: [

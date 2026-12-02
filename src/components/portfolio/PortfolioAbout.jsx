@@ -51,7 +51,7 @@ const PortfolioAbout = () => {
             About <span className="text-gradient">Luqman TRA</span>
           </h2>
           <p className="section-subtitle">
-            Full-Stack Developer & Cybersecurity Specialist holding a Bachelor of IT in
+            Data Engineer at PETRONAS holding a Bachelor of IT in
             <strong> Cyber Security from UPTM</strong> and Diploma in Computer Science from <strong>KUPTM</strong>.
           </p>
         </div>
@@ -60,25 +60,27 @@ const PortfolioAbout = () => {
         <div className="about-overview-grid">
           <div className="about-bio-card glass-panel">
             <h3 className="bio-heading">
-              Bridging Mission-Critical Systems Support with Modern Full-Stack Development
+              Bridging Data Engineering, Systems Support, and Full-Stack Development
             </h3>
             <p className="bio-text">
-              I am a results-oriented Full-Stack Developer and Systems Engineer based in Malaysia.
-              My expertise centers on ensuring uninterrupted uptime and maximum threat resilience for
+              I am a <strong>Data Engineer at PETRONAS</strong> based in Malaysia, with earlier experience
+              in technical support and full-stack software engineering, and an ongoing focus on DevOps.
+              My background includes ensuring uninterrupted uptime and maximum threat resilience for
               vital enterprise environments—including managing server infrastructure for the <strong>Pusat Darah Negara (PDN)
                 Blood Bank System</strong> across Ministry of Health (KKM) hospital departments.
             </p>
             <p className="bio-text">
-              With a background spanning <strong>Junior Software Engineer at RSA Khidmat & Teknologi</strong>,
-              <strong> System Engineer Intern at Beyond2u</strong>, and leading independent freelance software projects,
-              I blend deep systems engineering (Linux, Docker, Terraform) with modern web craftsmanship (Laravel, React, Astro).
+              With a background spanning <strong>Technical Support Engineer at Fronix Sdn Bhd</strong>,
+              <strong> Junior Software Engineer at RSA Khidmat & Teknologi</strong>,
+              <strong> System Engineer Intern at Beyond2u</strong>, and independent freelance software projects,
+              I blend DevOps and systems engineering (Linux, Docker, Terraform) with modern web craftsmanship (Laravel, React, Astro).
               My work is guided by stringent cybersecurity standards and proactive monitoring (Checkmk, ESET).
             </p>
 
             <div className="bio-quick-facts">
               <div className="fact-item">
                 <FaCheckCircle className="fact-check" />
-                <span><strong>Focus:</strong> Independent Full-Stack Development, Linux Server & Security</span>
+                <span><strong>Focus:</strong> Data Engineering, DevOps, Full-Stack Development & Security</span>
               </div>
               <div className="fact-item">
                 <FaCheckCircle className="fact-check" />

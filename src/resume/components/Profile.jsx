@@ -30,7 +30,7 @@ const Profile = () => {
           </div>
 
           <h1 className="resume-name">Luqman Hakim</h1>
-          <p className="resume-role-tag">Full-Stack Web Developer & Cybersecurity Specialist</p>
+          <p className="resume-role-tag">Data Engineer at PETRONAS</p>
 
           <div className="resume-location-badge">
             <FaMapMarkerAlt className="loc-icon" />

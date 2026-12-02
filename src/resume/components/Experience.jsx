@@ -4,6 +4,16 @@ import './Experience.css'
 const Experience = () => {
   const experiences = [
     {
+      title: 'Data Engineer',
+      company: 'PETRONAS',
+      location: '[CONFIRM]',
+      period: 'Nov 2026 - Present',
+      type: '[CONFIRM]',
+      achievements: [
+        '[CONFIRM: 2 or 3 short bullets about my day-to-day data engineering work]'
+      ]
+    },
+    {
       title: 'Technical Support Engineer',
       company: 'Fronix Sdn Bhd',
       location: 'Petaling Jaya, Malaysia',

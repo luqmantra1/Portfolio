@@ -17,10 +17,10 @@ import './PortfolioHero.css'
 
 const PortfolioHero = () => {
   const roles = [
+    'Data Engineer at PETRONAS',
     'Full-Stack Developer (Next.js, Laravel, React)',
     'Cybersecurity & Systems Specialist',
-    'Enterprise Linux Administrator',
-    'Independent IT Solutions Specialist'
+    'Enterprise Linux & DevOps Specialist'
   ]
 
   const [currentRoleIndex, setCurrentRoleIndex] = useState(0)
@@ -86,7 +86,7 @@ const PortfolioHero = () => {
 
             {/* Main Greeting & Identity */}
             <div className="hero-intro">
-              <span className="hero-eyebrow">Full-Stack & Systems Engineering</span>
+              <span className="hero-eyebrow">Data Engineering, Full-Stack & DevOps</span>
               <h1 className="hero-title">
                 Hi, I'm <span className="text-gradient">Luqman TRA</span>
               </h1>
@@ -101,13 +101,9 @@ const PortfolioHero = () => {
               </span>
             </div>
 
-            {/* High-Impact Description (No company mention here, standalone freelance focus) */}
+            {/* High-Impact Description */}
             <p className="hero-description">
-              Independent <strong>Full-Stack Developer & Cybersecurity Specialist</strong> with a
-              degree in <strong>Cyber Security from UPTM</strong>. I specialize in administering
-              mission-critical <strong>Linux server infrastructure</strong> (including hospital blood
-              bank system deployments), enterprise endpoint protection (<strong>ESET, Checkmk, JumpServer</strong>),
-              and crafting high-performance, secure web applications with <strong>Next.js, React, Laravel</strong>, and <strong>Docker</strong>.
+              <strong>Data Engineer at PETRONAS</strong> with a degree in <strong>Cyber Security from UPTM</strong> and earlier experience in <strong>technical support</strong> and <strong>full-stack development</strong>. Alongside my focus in <strong>DevOps</strong> and <strong>Linux server infrastructure</strong> (including hospital blood bank system deployments and <strong>ESET, Checkmk, JumpServer</strong>), I build high-performance, secure web applications with <strong>Next.js, React, Laravel</strong>, and <strong>Docker</strong>.
             </p>
 
             {/* Call to Actions */}
@@ -222,7 +218,7 @@ const PortfolioHero = () => {
                 <div className="profile-image-frame">
                   <img
                     src={avatarImg}
-                    alt="Luqman TRA - Full-Stack Developer"
+                    alt="Luqman TRA - Data Engineer"
                     className="hero-avatar-photo"
                     onError={(e) => {
                       e.target.onerror = null
@@ -235,8 +231,8 @@ const PortfolioHero = () => {
                 <div className="profile-info-compact">
                   <h3 className="profile-compact-name">Luqman TRA</h3>
                   <p className="profile-compact-role">
-                    Full-Stack Developer & Security Engineer <br />
-                    <span className="company-tag">Independent IT Consultant</span>
+                    Data Engineer <br />
+                    <span className="company-tag">PETRONAS</span>
                   </p>
                   <div className="profile-compact-location">
                     <span className="location-dot"></span> Kuala Lumpur, Malaysia
