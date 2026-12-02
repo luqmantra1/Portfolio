@@ -1,12 +1,18 @@
 import { FaRocket, FaCrown, FaLaptopCode } from 'react-icons/fa'
 
+export const SHOW_DISCOUNT = true
+export const OFFER_END_DATE = ''
+
+export const formatRM = (amount) => `RM ${amount.toLocaleString('en-US')}`
+
 export const tiers = [
   {
     id: 'basic',
     name: 'Basic',
     tagline: 'Digital Presence',
     badge: 'Starter Package',
-    priceMYR: 'RM 1,899',
+    originalPrice: 1899,
+    discountedPrice: 1599,
     priceSubtext: 'Starting from / per project',
     highlighted: false,
     icon: FaLaptopCode,
@@ -28,7 +34,8 @@ export const tiers = [
     name: 'Professional',
     tagline: 'Custom Web App',
     badge: '⭐ Most Popular / Best Value',
-    priceMYR: 'RM 4,899',
+    originalPrice: 4899,
+    discountedPrice: 3999,
     priceSubtext: 'Starting from / per project',
     highlighted: true,
     icon: FaRocket,
@@ -50,7 +57,8 @@ export const tiers = [
     name: 'Premium',
     tagline: 'Enterprise Solution',
     badge: 'High Security & DevOps',
-    priceMYR: 'RM 8,900',
+    originalPrice: 8900,
+    discountedPrice: 7490,
     priceSubtext: 'Starting from / enterprise deployment',
     highlighted: false,
     icon: FaCrown,

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { FaShieldAlt, FaBolt, FaEnvelope } from 'react-icons/fa'
-import { tiers } from './servicesPricing.data'
+import { tiers, SHOW_DISCOUNT, OFFER_END_DATE, formatRM } from './servicesPricing.data'
 import PricingCard from './PricingCard'
 import QuotationModal from './QuotationModal'
 import './ServicesPricing.css'
@@ -17,8 +17,12 @@ function ServicesPricing() {
     message: ''
   })
 
+  const largestSaving = Math.max(...tiers.map((tier) => tier.originalPrice - tier.discountedPrice))
+  const offerEndText = OFFER_END_DATE.trim()
+
   const handleOpenInquiry = (tier) => {
-    setSelectedPlan(tier)
+    const activePrice = SHOW_DISCOUNT ? tier.discountedPrice : tier.originalPrice
+    setSelectedPlan({ ...tier, priceMYR: formatRM(activePrice) })
     setInquirySent(false)
     setCopied(false)
   }
@@ -99,6 +103,16 @@ ${formData.name || 'Prospective Client'}`
             Direct quotation inquiries routed immediately to <strong>luqmantra1@gmail.com</strong>.
           </p>
         </div>
+
+        {/* Launch Offer Banner */}
+        {SHOW_DISCOUNT && (
+          <div className="launch-offer-row">
+            <span className="launch-offer-pill">
+              Launch offer: save up to {formatRM(largestSaving)}
+              {offerEndText ? ` until ${offerEndText}` : ''}
+            </span>
+          </div>
+        )}
 
         {/* 3-Tier Pricing Grid */}
         <div className="pricing-grid">

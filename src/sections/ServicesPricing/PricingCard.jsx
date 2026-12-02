@@ -1,7 +1,12 @@
 import { FaCheck, FaArrowRight } from 'react-icons/fa'
+import { SHOW_DISCOUNT, formatRM } from './servicesPricing.data'
 
 function PricingCard({ tier, onSelect }) {
   const TierIcon = tier.icon
+  const saving = tier.originalPrice - tier.discountedPrice
+  const originalFormatted = formatRM(tier.originalPrice)
+  const discountedFormatted = formatRM(tier.discountedPrice)
+  const activeFormatted = SHOW_DISCOUNT ? discountedFormatted : originalFormatted
 
   return (
     <div className={`pricing-card glass-panel ${tier.highlighted ? 'tier-highlighted' : ''}`}>
@@ -25,10 +30,31 @@ function PricingCard({ tier, onSelect }) {
 
       {/* Price in MYR Box */}
       <div className="tier-price-box">
-        <div className="price-main">
-          <span className="price-amount">{tier.priceMYR}</span>
-          <span className="price-currency">MYR</span>
-        </div>
+        {SHOW_DISCOUNT ? (
+          <>
+            <div className="price-discount-meta">
+              <del className="price-original">
+                <span className="sr-only">Original price: </span>
+                {originalFormatted}
+              </del>
+              <span className="price-save-pill">
+                Save {formatRM(saving)}
+              </span>
+            </div>
+            <div className="price-main">
+              <ins className="price-discounted">
+                <span className="sr-only">Discounted price: </span>
+                <span className="price-amount">{discountedFormatted}</span>
+              </ins>
+              <span className="price-currency">MYR</span>
+            </div>
+          </>
+        ) : (
+          <div className="price-main">
+            <span className="price-amount">{originalFormatted}</span>
+            <span className="price-currency">MYR</span>
+          </div>
+        )}
         <span className="price-subtext">{tier.priceSubtext}</span>
       </div>
 
@@ -66,7 +92,7 @@ function PricingCard({ tier, onSelect }) {
         className={`btn tier-cta-btn ${tier.highlighted ? 'btn-primary' : 'btn-secondary'}`}
         onClick={() => onSelect(tier)}
       >
-        <span>Request {tier.name} Quote ({tier.priceMYR})</span>
+        <span>Request {tier.name} Quote ({activeFormatted})</span>
         <FaArrowRight className="cta-arrow" />
       </button>
     </div>
