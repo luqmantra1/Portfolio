@@ -1,19 +1,7 @@
 import { useState } from 'react'
-import { FaHeart, FaCamera, FaTshirt, FaHandsHelping, FaTimes } from 'react-icons/fa'
+import { FaCamera, FaTshirt, FaHandsHelping, FaTimes } from 'react-icons/fa'
+import { volunteeringImages } from './volunteering.data'
 import './Volunteering.css'
-
-const volunteeringImages = [
-  '/sulam1.jpeg',
-  '/sulam2.jpeg',
-  '/sulam3.jpeg',
-  '/sulam4.jpeg',
-  '/sulam5.jpeg',
-  '/sulam6.jpeg',
-  '/sulam7.jpeg',
-  '/sulam8.jpeg',
-  '/sulam9.jpeg',
-  '/sulam10.jpeg',
-]
 
 function Volunteering() {
   const [activePhoto, setActivePhoto] = useState(null)

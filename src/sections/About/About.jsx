@@ -1,42 +1,14 @@
 import {
   FaServer,
   FaShieldAlt,
-  FaCode,
-  FaBrain,
   FaGraduationCap,
-  FaBriefcase,
   FaCheckCircle,
   FaTerminal
 } from 'react-icons/fa'
+import { pillars } from './about.data'
 import './About.css'
 
 function About() {
-  const pillars = [
-    {
-      icon: <FaServer className="pillar-icon" />,
-      title: 'Enterprise Linux Administration',
-      desc: 'Expertise in administering production Linux servers. Currently supporting the Pusat Darah Negara (PDN) Blood Bank System across Ministry of Health (KKM) hospital departments nationwide.',
-      tags: ['RHEL / Ubuntu / Rocky', 'JumpServer', 'Server Hardening', 'High Availability']
-    },
-    {
-      icon: <FaShieldAlt className="pillar-icon" />,
-      title: 'Enterprise Security & Monitoring',
-      desc: 'Deploying ESET Endpoint & Server Security solutions (UiTM) and managing Kaspersky Anti-Virus operations (RTM). Deep proficiency in Checkmk automated monitoring, SIEM, and SOC readiness.',
-      tags: ['ESET Certified', 'Checkmk', 'Kaspersky', 'SIEM / SOC']
-    },
-    {
-      icon: <FaCode className="pillar-icon" />,
-      title: 'Full-Stack Web Engineering',
-      desc: 'Developing high-speed, secure web systems using PHP (Laravel, CodeIgniter) and modern frontend architectures (React.js, Astro). Built the e-Statistik System for Lembaga Pelabuhan Kuantan.',
-      tags: ['PHP / Laravel', 'CodeIgniter', 'React.js', 'Astro', 'MySQL']
-    },
-    {
-      icon: <FaBrain className="pillar-icon" />,
-      title: 'DevOps & Applied AI',
-      desc: 'Automating deployments with Docker, Terraform, and GitHub Actions CI/CD. Built computer vision solutions with Python, YOLOv8, and Streamlit achieving 85% accuracy in production.',
-      tags: ['Docker', 'Terraform', 'GitHub Actions', 'Python / YOLOv8']
-    }
-  ]
 
   return (
     <section id="about" className="portfolio-about">
@@ -132,22 +104,27 @@ function About() {
 
         {/* 4 Pillars of Competence */}
         <div className="pillars-grid">
-          {pillars.map((pillar, idx) => (
-            <div key={idx} className="pillar-card glass-panel">
-              <div className="pillar-header">
-                <div className="pillar-icon-box">{pillar.icon}</div>
-                <h4 className="pillar-title">{pillar.title}</h4>
+          {pillars.map((pillar, idx) => {
+            const PillarIcon = pillar.icon
+            return (
+              <div key={idx} className="pillar-card glass-panel">
+                <div className="pillar-header">
+                  <div className="pillar-icon-box">
+                    <PillarIcon className="pillar-icon" />
+                  </div>
+                  <h4 className="pillar-title">{pillar.title}</h4>
+                </div>
+                <p className="pillar-description">{pillar.desc}</p>
+                <div className="pillar-tags">
+                  {pillar.tags.map((tag, tIdx) => (
+                    <span key={tIdx} className="badge badge-cyan">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
               </div>
-              <p className="pillar-description">{pillar.desc}</p>
-              <div className="pillar-tags">
-                {pillar.tags.map((tag, tIdx) => (
-                  <span key={tIdx} className="badge badge-cyan">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>

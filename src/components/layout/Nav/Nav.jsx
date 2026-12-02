@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react'
-import { FaBars, FaTimes, FaFileAlt, FaShieldAlt, FaRocket, FaEnvelope } from 'react-icons/fa'
+import { FaBars, FaTimes, FaFileAlt, FaRocket } from 'react-icons/fa'
 import avatarImg from '../../../assets/images/avatar.jpg'
+import { navItems } from './nav.data'
+import NavMobileDrawer from './NavMobileDrawer'
 import './Nav.css'
 
 function Nav({ activeSection, onNavigateToResume }) {
@@ -14,17 +16,6 @@ function Nav({ activeSection, onNavigateToResume }) {
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
-
-  const navItems = [
-    { id: 'home', label: 'Home' },
-    { id: 'about', label: 'About' },
-    { id: 'experience', label: 'Experience' },
-    { id: 'education', label: 'Education' },
-    { id: 'projects', label: 'Projects' },
-    { id: 'skills', label: 'Skills' },
-    { id: 'pricing', label: 'Services' },
-    { id: 'contact', label: 'Contact' }
-  ]
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id)
@@ -122,67 +113,14 @@ function Nav({ activeSection, onNavigateToResume }) {
       </header>
 
       {/* Mobile Drawer Menu */}
-      <div
-        className={`mobile-drawer-backdrop ${isOpen ? 'open' : ''}`}
-        onClick={() => setIsOpen(false)}
-      >
-        <div
-          className="mobile-drawer-content"
-          onClick={(e) => e.stopPropagation()}
-        >
-          <div className="mobile-drawer-header">
-            <div className="drawer-brand-info">
-              <span className="drawer-name">Luqman TRA</span>
-              <span className="drawer-role">● Available for Freelance & IT</span>
-            </div>
-            <button
-              className="drawer-close-btn"
-              onClick={() => setIsOpen(false)}
-              aria-label="Close menu"
-            >
-              <FaTimes />
-            </button>
-          </div>
-
-          <ul className="mobile-nav-list">
-            {navItems.map((item) => (
-              <li key={item.id}>
-                <a
-                  href={`#${item.id}`}
-                  className={`mobile-nav-link ${activeSection === item.id ? 'active' : ''}`}
-                  onClick={(e) => {
-                    e.preventDefault()
-                    scrollToSection(item.id)
-                  }}
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-
-          <div className="mobile-drawer-actions">
-            <button
-              className="btn btn-secondary mobile-action-btn"
-              onClick={() => {
-                setIsOpen(false)
-                onNavigateToResume()
-              }}
-            >
-              <FaFileAlt /> View Detailed Resume
-            </button>
-            <button
-              className="btn btn-primary mobile-action-btn"
-              onClick={() => {
-                setIsOpen(false)
-                scrollToSection('pricing')
-              }}
-            >
-              <FaRocket /> Services & Pricing
-            </button>
-          </div>
-        </div>
-      </div>
+      <NavMobileDrawer
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+        navItems={navItems}
+        activeSection={activeSection}
+        scrollToSection={scrollToSection}
+        onNavigateToResume={onNavigateToResume}
+      />
     </>
   )
 }
