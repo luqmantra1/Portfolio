@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { FaBars, FaTimes, FaFileAlt, FaShieldAlt, FaRocket, FaEnvelope } from 'react-icons/fa'
-import avatarImg from '../../assets/avatar.jpg'
+import avatarImg from '../../assets/images/avatar.jpg'
 import './PortfolioNav.css'
 
 const PortfolioNav = ({ activeSection, onNavigateToResume }) => {

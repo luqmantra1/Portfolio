@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import LoadingScreen from './components/LoadingScreen'
 import Portfolio from './components/Portfolio'
 import ResumeApp from './resume/App'
-import './App.css'
 
 function App() {
   const [isLoading, setIsLoading] = useState(true)

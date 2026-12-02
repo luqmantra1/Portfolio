@@ -12,7 +12,7 @@ import {
   FaCheckCircle
 } from 'react-icons/fa'
 import { SiDocker, SiLinux, SiReact, SiLaravel } from 'react-icons/si'
-import avatarImg from '../../assets/avatar.jpg'
+import avatarImg from '../../assets/images/avatar.jpg'
 import './PortfolioHero.css'
 
 const PortfolioHero = () => {

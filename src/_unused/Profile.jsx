@@ -1,5 +1,5 @@
 import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaFilePdf } from 'react-icons/fa'
-import avatarImg from '../assets/avatar.jpg'
+import avatarImg from '../assets/images/avatar.jpg'
 import './Profile.css'
 
 const Profile = () => {
