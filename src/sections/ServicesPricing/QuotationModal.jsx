@@ -1,5 +1,5 @@
 import { FaCheck, FaEnvelope, FaWhatsapp, FaCopy, FaTimes } from 'react-icons/fa'
-import CountryCodeSelect from '../../components/ui/CountryCodeSelect'
+import CountryCodeSelect from '@/components/ui/CountryCodeSelect'
 import './QuotationModal.css'
 
 function QuotationModal({

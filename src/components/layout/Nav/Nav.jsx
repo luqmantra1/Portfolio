@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { FaBars, FaTimes, FaFileAlt, FaRocket } from 'react-icons/fa'
-import avatarImg from '../../../assets/images/avatar.jpg'
+import avatarImg from '@/assets/images/avatar.jpg'
 import { navItems } from './nav.data'
 import NavMobileDrawer from './NavMobileDrawer'
 import './Nav.css'

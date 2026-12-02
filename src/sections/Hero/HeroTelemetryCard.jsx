@@ -1,6 +1,6 @@
 import { FaServer, FaShieldAlt, FaAward } from 'react-icons/fa'
 import { SiDocker, SiLinux, SiReact, SiLaravel } from 'react-icons/si'
-import avatarImg from '../../assets/images/avatar.jpg'
+import avatarImg from '@/assets/images/avatar.jpg'
 import './HeroTelemetryCard.css'
 
 function HeroTelemetryCard() {
